@@ -1,11 +1,16 @@
 {
-  "name": "@figma/my-make-file",
+  "name": "meu-portfolio",
   "private": true,
-  "version": "0.0.1",
+  "version": "0.0.0",
   "type": "module",
+  "homepage": "https://andriellyxxz.github.io/meu-portfolio",
   "scripts": {
+    "dev": "vite",
     "build": "vite build",
-    "dev": "vite"
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
